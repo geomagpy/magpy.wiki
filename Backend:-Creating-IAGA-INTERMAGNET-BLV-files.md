@@ -13,10 +13,10 @@ Got to Menu->Applications->MagPy->Python
 Then run the python interpretor:
 
 Import all basic magpy packages
-       >>> from magpy.stream import *
+>>> from magpy.stream import *
 
 read all definitive one minute data of one year and caluculate means
-       >>> data = read("c:\my\path\wic2018*")
+>>> data = read("c:\my\path\wic2018*")
 
 eventually convert your data to x,y,z
 >>> data = data.hdz2xyz()
