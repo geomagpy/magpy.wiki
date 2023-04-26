@@ -9,7 +9,7 @@ The steps to produce a baseline and to use it for correction in the GUI are as f
 
 2. Load the BLV_... -> go to panel "Analysis" -> use "Fit" button and select am appropriate baseline fit (I would suggest to start with the default values also you might need to increase the amount of knot points (0.3 -> 0.1 or lower) => know your baseline is in the memory and can be used
 
-3. Load a variometer file (or many of them) within the time range covered by the basevalue file. Think about to possibly filter the data depending on export format in step 6. For example IAF demands one-minute data.
+3. Load a variometer file (or many of them) within the time range covered by the basevalue file. Think about to possibly filter the data depending on export format used in step 6. For example IAF demands one-minute data.
 
 4. Go to panel "Analysis" -> "Baseline" button is active know -> press "Baseline" -> select the correct one (there should only  be one if you followed the instructions above) -> choose "Adopt baseline"
 
